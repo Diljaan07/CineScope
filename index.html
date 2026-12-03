@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineScope | Movie Explorer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <span>🎬</span> CineScope
+        </div>
+
+        <nav class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#movies">Explore</a>
+            <a href="#favorites">My Favorites</a>
+        </nav>
+
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search movies..."
+            >
+            <button id="searchBtn">Search</button>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="hero-tag">YOUR MOVIE DESTINATION</span>
+
+                <h1>Discover Movies<br>
+                    You'll <span>Love.</span>
+                </h1>
+
+                <p>
+                    Explore thousands of movies, discover new favourites
+                    and find your next cinematic experience.
+                </p>
+
+                <a href="#movies" class="explore-btn">
+                    Explore Movies →
+                </a>
+            </div>
+        </section>
+
+
+        <!-- Movie Section -->
+        <section class="movie-section" id="movies">
+
+            <div class="section-header">
+                <div>
+                    <span class="section-tag">EXPLORE COLLECTION</span>
+                    <h2>Discover Movies</h2>
+                </div>
+
+                <select id="sortMovies">
+                    <option value="popular">Popular</option>
+                    <option value="rating">Top Rated</option>
+                    <option value="latest">Latest</option>
+                </select>
+            </div>
+
+
+            <!-- Genre Filters -->
+            <div class="genre-filters" id="genreFilters">
+                <button class="genre-btn active" data-genre="all">
+                    All
+                </button>
+
+                <button class="genre-btn" data-genre="28">
+                    Action
+                </button>
+
+                <button class="genre-btn" data-genre="35">
+                    Comedy
+                </button>
+
+                <button class="genre-btn" data-genre="18">
+                    Drama
+                </button>
+
+                <button class="genre-btn" data-genre="27">
+                    Horror
+                </button>
+
+                <button class="genre-btn" data-genre="878">
+                    Sci-Fi
+                </button>
+
+                <button class="genre-btn" data-genre="10749">
+                    Romance
+                </button>
+            </div>
+
+
+            <!-- Movie Cards will be added using JavaScript -->
+            <div class="movie-grid" id="movieGrid">
+
+                <div class="loading-message">
+                    Loading movies...
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Favorites Section -->
+        <section class="movie-section favorites-section" id="favorites">
+
+            <div class="section-header">
+                <div>
+                    <span class="section-tag">YOUR COLLECTION</span>
+                    <h2>My Favorites ❤️</h2>
+                </div>
+            </div>
+
+            <div class="movie-grid" id="favoritesGrid">
+
+                <div class="empty-message">
+                    Your favorite movies will appear here.
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Movie Details Modal -->
+    <div class="modal" id="movieModal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" id="closeModal">
+                &times;
+            </button>
+
+            <div id="modalBody">
+                <!-- Movie details will be displayed here -->
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">🎬 CineScope</div>
+
+        <p>
+            Discover. Explore. Experience Cinema.
+        </p>
+
+        <p class="copyright">
+            © 2026 CineScope. All Rights Reserved.
+        </p>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
